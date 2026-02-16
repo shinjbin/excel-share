@@ -1,0 +1,44 @@
+﻿<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Excel Share</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Excel Share</h1>
+
+    <section class="panel">
+      <h2>1) 엑셀 업로드</h2>
+      <input id="fileInput" type="file" accept=".xlsx,.xls" />
+      <button id="uploadBtn" type="button">업로드</button>
+      <p id="uploadStatus" class="status"></p>
+    </section>
+
+    <section class="panel">
+      <h2>2) 저장된 문서</h2>
+      <div class="row">
+        <select id="fileList"></select>
+        <button id="loadBtn" type="button">불러오기</button>
+      </div>
+      <p id="loadStatus" class="status"></p>
+    </section>
+
+    <section class="panel">
+      <h2>3) 표 수정</h2>
+      <div class="row">
+        <button id="addRowBtn" type="button">행 추가</button>
+        <button id="addColBtn" type="button">열 추가</button>
+        <button id="saveBtn" type="button">저장</button>
+      </div>
+      <div id="tableWrap" class="table-wrap"></div>
+      <p id="saveStatus" class="status"></p>
+    </section>
+  </div>
+
+  <script src="/xlsx.min.js"></script>
+  <script src="/app.js"></script>
+</body>
+</html>
